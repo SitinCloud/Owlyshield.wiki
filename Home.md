@@ -9,6 +9,27 @@ We at SitinCloud strongly believe that cybersecurity products should always be o
 Owlyshield is an open-source AI-driven behaviour based antivirus engine written in Rust. 
 As of now, the model was **specifically trained to detect and kill ransomwares** but we think this technology can be used in a more general way to detect other malwares categories.
 
+## How it works - Overview
+
+1. A minifilter (a file system filter driver) intercepts I/O request packets (IRPs) to collect metadata about what happens on the disks (*DriverMsg* in the sources),
+2. *Owlyshield-predict* uses the previously created *DriverMsgs* to compute features submitted to a RNN (a special type of neural network wich works on sequences). Behavioural as well as static analysis are performed.
+3. If the RNN predicts a malware, *owlyshield-predict* asks the minifilter to kill the malicious processes and send a very detailed report about what happened to your SIEM tools (and/or a local file).
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Architecture2.png" alt="Architecture" style="align:center">
+
+As of now, this model has been trained exclusively on ransomwares (our training exemples set cardinality exceeds 110,000 ransomwares).
+
+## Components
+
+Owlyshield consists of the following components:
+* Runtime components:
+  * Owlyshield Predict - the prediction unit (user space) collects data from the minifilter to make prediction about running processes. This is a Windows service that depends on the minifilter
+  * Installer - to make the installation easier (creation of the two predict and minifilter services and their registry keys)
+  * RustWinToast - a basic exe to toast notifications
+* Driver components:
+  * Owlyshield Minifilter - the driver (user space), intercepts i/o operations and processes creations that will be used by *Owlyshield Predict*. The minifilter is also responsible for killing suspect processes families
+* Deep Learning:
+  * Keras script used to train the model and create the tflite file used by *Owlyshield Predict*
+
 ## How to install the free edition ?
 
 ## Why still another product against ransomwares ?
@@ -41,27 +62,7 @@ However we cannot guarantee that we will do it in an immediate nor quick way.
 Issues that subscribers to our commercial version or valued added reseelers may rise will of course be handled in priority.
 
 
-# How it works - Overview
 
-1. A minifilter (a file system filter driver) intercepts I/O request packets (IRPs) to collect metadata about what happens on the disks (*DriverMsg* in the sources),
-2. *Owlyshield-predict* uses the previously created *DriverMsgs* to compute features submitted to a RNN (a special type of neural network wich works on sequences). Behavioural as well as static analysis are performed.
-3. If the RNN predicts a malware, *owlyshield-predict* asks the minifilter to kill the malicious processes and send a very detailed report about what happened to your SIEM tools (and/or a local file).
-<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Architecture2.png" alt="Architecture" style="align:center">
-
-As of now, this model has been trained exclusively on ransomwares (our training exemples set cardinality exceeds 110,000 ransomwares).
-
-
-# Components
-
-Owlyshield consists of the following components:
-* Runtime components:
-  * Owlyshield Predict - the prediction unit (user space) collects data from the minifilter to make prediction about running processes. This is a Windows service that depends on the minifilter
-  * Installer - to make the installation easier (creation of the two predict and minifilter services and their registry keys)
-  * RustWinToast - a basic exe to toast notifications
-* Driver components:
-  * Owlyshield Minifilter - the driver (user space), intercepts i/o operations and processes creations that will be used by *Owlyshield Predict*. The minifilter is also responsible for killing suspect processes families
-* Deep Learning:
-  * Keras script used to train the model and create the tflite file used by *Owlyshield Predict*
 	
 We plan to make the following components available to the community in the next future:
 * The malwares to cybersecurity researchers through a new online platform we are working on, including the 100,000 ransomwares we used to train our model
