@@ -18,7 +18,7 @@ Here is a direct link to the v1.0.0 release: https://github.com/SitinCloud/Owlys
 For the moment your Windows system may still say you that, as the Owlyshield installer is not frequently downloaded, it may be dangerous so you should discard it. Well that's not true. On the contrary you should keep it using the appropriate option (Keep). Once this achieved please run the installer and follow the installation process.
 
 Click on Run in the security warning (it is just because the free edition is not signed):
-<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community10.png" alt="Installation" style="align:center">
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community20.png" alt="Installation" style="align:center">
 
 Select installation language and click OK.
 
