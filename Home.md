@@ -23,7 +23,10 @@ Click on Run in the security warning (it is just because the free edition is not
 
 <img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community20.png" alt="Installation" style="align:center">
 
+
 Select installation language and click OK.
+
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community30.png" alt="Installation" style="align:center">
 
 Please read the licence agreement and accept it if you do agree (there is no booby trap since it is the European Union licence for open source products). 
 
