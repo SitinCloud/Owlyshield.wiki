@@ -50,17 +50,17 @@ If you have activated the Telemetry module please enter your details and click N
 
 If needed change the Start Menu details and click Next to continue.
 
-<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community80.png" alt="Installation" style="align:center">
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community90.png" alt="Installation" style="align:center">
 
 
 Check one last time that all keyed in data is OK and click Install.
 
-<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community90.png" alt="Installation" style="align:center">
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community100.png" alt="Installation" style="align:center">
 
 
 Then please click Finish since the installation process is finished.
 
-<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community100.png" alt="Installation" style="align:center">
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community110.png" alt="Installation" style="align:center">
 
 
 If you want to make sure Owlyshield runs normally please check that the Owlyshield service is running. 
