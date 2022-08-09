@@ -42,14 +42,10 @@ Issues that subscribers to our commercial version or valued added reseelers may 
 
 # How it works - Overview
 
-Processes creation defines a family tree where nodes have a unique parent. All processes are children of the Windows  *System* process (pid = 4). This allows us to define subfamilies identified by a group id (which obviously has nothing to do with the Linux one):
-
-![Processes family tree](https://www.sitincloud.com/wp-content/uploads/2019/05/gid_trees.jpg)
-
-Owlyshield collects and analyse meta-data on inputs and outputs (I/O) using a RNN to monitor and kill suspect processes.
-
-![Components](https://www.sitincloud.com/wp-content/uploads/2019/05/Architecture.jpg)
-
+1. A minifilter (a file system filter driver) intercepts I/O request packets (IRPs) to collect metadata about what happens on the disks (*DriverMsg* in the sources),
+2. *Owlyshield-predict* uses the previously created *DriverMsgs* to compute features submitted to a RNN (a special type of neural network wich works on sequences). Behavioural as well as static analysis are performed.
+3. If the RNN predicts a malware, *owlyshield-predict* asks the minifilter to kill the malicious processes and send a very detailed report about what happened to your SIEM tools (and/or a local file).
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Architecture2.png" alt="Architecture" style="align:center">
 
 As of now, this model has been trained exclusively on ransomwares (our training exemples set cardinality exceeds 110,000 ransomwares).
 
