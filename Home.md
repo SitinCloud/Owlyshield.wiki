@@ -25,14 +25,19 @@ What we see everyday:
 * IT services relying entirely on closed proprietary security products they don't know anything about (*"We lost our data with a ransomware last year. But now we bought *XYZ* and feel protected"*). This is not a sound defense strategy
 
 
-## Community vs commercial versions
+## Free vs commercial versions
 
-Both versions share the same source code. The commercial version adds the following features:
+The Free Edition (community edition) is fully operational and will efficiently protect your system against ransomwares. You don't need anymore to start Windows in test-signing mode since we now provide the signed driver in the community version.
 
-* Driver signing of the minifilter, allowing it to be intalled without having to start Windows in test-signing mode
-* A webapp gathering all incidents data to help IT staff to understand the scope of the attack within the company networks and act accordingly (or classify it as a false positive)
-* Interfaces with your log management tools (we even provide an API)
-* Scheduled tasks to auto-update the whole application
+The Pro Edition (commercial edition) adds the following features:
+* A webapp gathering all incidents data to help IT staff to understand the scope of the attack within the company networks and act accordingly (or classify it as a false positive),
+* Interfaces with your log management tools (we even provide an API),
+* Scheduled tasks to auto-update the application.
+
+Within the frame of the free version usage we will do our best to help you finding a solution for any issue you may rise in the GitHub issue management system (https://github.com/SitinCloud/Owlyshield/issues).
+However we cannot guarantee that we will do it in an immediate nor quick way.
+
+Issues that subscribers to our commercial version or valued added reseelers may rise will of course be handled in priority.
 
 
 # How it works - Overview
