@@ -65,7 +65,11 @@ Then please click Finish since the installation process is finished.
 
 If you want to make sure Owlyshield runs normally please check that the Owlyshield service is running. 
 
-If Owlyshield detects something dangerous it will post an event in the Windows events viewers.
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community120.png" alt="Installation" style="align:center">
+
+If Owlyshield detects something dangerous it will post an event in the Windows events viewers.44
+
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community130.png" alt="Installation" style="align:center">
 
 
 ## How it works - Overview
