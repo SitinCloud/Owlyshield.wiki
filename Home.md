@@ -35,6 +35,10 @@ Check one last time that all keyed in data is OK and click Install.
 
 Then please click Finish since the installation process is finished.
 
+If you want to make sure Owlyshield runs normally please check that the Owlyshield service is running. 
+
+If Owlyshield detects something dangerous it will post an event in the Windows events viewers.
+
 
 ## How it works - Overview
 
