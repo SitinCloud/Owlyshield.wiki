@@ -41,7 +41,21 @@ Select installation language and click OK.
 
 Please read the licence agreement and accept it if you do agree (there is no booby trap since it is the European Union licence for open source products). 
 
+Please click Next.
 
+Choose the location you want the installer to use to put Owlyshield components in. Once done please click Next and confirm by yes if this suits your desire.
+
+By default the system suggests you to install the Telemetry module which will allow you to register as a contributor and benefit from better support. Once again there is no booby trap, you will not be tracked and this is not mandatory to use Owlyshield. Once your choice made please click Next.
+
+If you have activated the Telemetry module please enter your details and click Next.
+
+If needed change the Start Menu details and click Next to continue.
+
+Check one last time that all keyed in data is OK and click Install.
+
+Then please click Finish since the installation process is finished.
+
+ 
 
 
 ## Why still another product against ransomwares ?
