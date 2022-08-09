@@ -32,6 +32,9 @@ Owlyshield consists of the following components:
 
 ## How to install the free edition ?
 
+Start by downloading the Free edition installer here: https://github.com/SitinCloud/Owlyshield/releases/download/v1.0.0/owlyshield-ransom-community.exe
+
+
 ## Why still another product against ransomwares ?
 
 Cybersecurity is a game where attacking players have a significant advantage over their victims:
