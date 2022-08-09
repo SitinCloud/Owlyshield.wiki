@@ -9,30 +9,10 @@ We at SitinCloud strongly believe that cybersecurity products should always be o
 Owlyshield is an open-source AI-driven behaviour based antivirus engine written in Rust. 
 As of now, the model was **specifically trained to detect and kill ransomwares** but we think this technology can be used in a more general way to detect other malwares categories.
 
-## How it works - Overview
-
-1. A minifilter (a file system filter driver) intercepts I/O request packets (IRPs) to collect metadata about what happens on the disks (*DriverMsg* in the sources),
-2. *Owlyshield-predict* uses the previously created *DriverMsgs* to compute features submitted to a RNN (a special type of neural network wich works on sequences). Behavioural as well as static analysis are performed.
-3. If the RNN predicts a malware, *owlyshield-predict* asks the minifilter to kill the malicious processes and send a very detailed report about what happened to your SIEM tools (and/or a local file).
-<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Architecture2.png" alt="Architecture" style="align:center">
-
-As of now, this model has been trained exclusively on ransomwares (our training exemples set cardinality exceeds 110,000 ransomwares).
-
-## Components
-
-Owlyshield consists of the following components:
-* Runtime components:
-  * Owlyshield Predict - the prediction unit (user space) collects data from the minifilter to make prediction about running processes. This is a Windows service that depends on the minifilter
-  * Installer - to make the installation easier (creation of the two predict and minifilter services and their registry keys)
-  * RustWinToast - a basic exe to toast notifications
-* Driver components:
-  * Owlyshield Minifilter - the driver (user space), intercepts i/o operations and processes creations that will be used by *Owlyshield Predict*. The minifilter is also responsible for killing suspect processes families
-* Deep Learning:
-  * Keras script used to train the model and create the tflite file used by *Owlyshield Predict*
-
 ## How to install the free edition ?
 
 Start by downloading the Free edition installer here: https://github.com/SitinCloud/Owlyshield/releases/download/v1.0.0/owlyshield-ransom-community.exe
+
 For the moment your Windows system may still say you that, as the Owlyshield installer is not frequently downloaded, it may be dangerous so you should discard it. Well that's not true. On the contrary you should keep it using the appropriate option (Keep). Once this achieved please run the installer and follow the installation process.
 
 Click on Run in the security warning (it is just because the free edition is not signed).
@@ -55,7 +35,27 @@ Check one last time that all keyed in data is OK and click Install.
 
 Then please click Finish since the installation process is finished.
 
- 
+
+## How it works - Overview
+
+1. A minifilter (a file system filter driver) intercepts I/O request packets (IRPs) to collect metadata about what happens on the disks (*DriverMsg* in the sources),
+2. *Owlyshield-predict* uses the previously created *DriverMsgs* to compute features submitted to a RNN (a special type of neural network wich works on sequences). Behavioural as well as static analysis are performed.
+3. If the RNN predicts a malware, *owlyshield-predict* asks the minifilter to kill the malicious processes and send a very detailed report about what happened to your SIEM tools (and/or a local file).
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Architecture2.png" alt="Architecture" style="align:center">
+
+As of now, this model has been trained exclusively on ransomwares (our training exemples set cardinality exceeds 110,000 ransomwares).
+
+## Components
+
+Owlyshield consists of the following components:
+* Runtime components:
+  * Owlyshield Predict - the prediction unit (user space) collects data from the minifilter to make prediction about running processes. This is a Windows service that depends on the minifilter
+  * Installer - to make the installation easier (creation of the two predict and minifilter services and their registry keys)
+  * RustWinToast - a basic exe to toast notifications
+* Driver components:
+  * Owlyshield Minifilter - the driver (user space), intercepts i/o operations and processes creations that will be used by *Owlyshield Predict*. The minifilter is also responsible for killing suspect processes families
+* Deep Learning:
+  * Keras script used to train the model and create the tflite file used by *Owlyshield Predict*
 
 
 ## Why still another product against ransomwares ?
