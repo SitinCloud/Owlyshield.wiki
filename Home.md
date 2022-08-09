@@ -9,6 +9,7 @@ We at SitinCloud strongly believe that cybersecurity products should always be o
 Owlyshield is an open-source AI-driven behaviour based antivirus engine written in Rust. 
 As of now, the model was **specifically trained to detect and kill ransomwares** but we think this technology can be used in a more general way to detect other malwares categories.
 
+## How to install the free edition ?
 
 ## Why still another product against ransomwares ?
 
