@@ -32,7 +32,12 @@ Please read the licence agreement and accept it if you do agree (there is no boo
 
 Please click Next.
 
+
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community40.png" alt="Installation" style="align:center">
+
 Choose the location you want the installer to use to put Owlyshield components in. Once done please click Next and confirm by yes if this suits your desire.
+
+
 
 By default the system suggests you to install the Telemetry module which will allow you to register as a contributor and benefit from better support. Once again there is no booby trap, you will not be tracked and this is not mandatory to use Owlyshield. Once your choice made please click Next.
 
