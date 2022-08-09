@@ -33,6 +33,15 @@ Owlyshield consists of the following components:
 ## How to install the free edition ?
 
 Start by downloading the Free edition installer here: https://github.com/SitinCloud/Owlyshield/releases/download/v1.0.0/owlyshield-ransom-community.exe
+For the moment your Windows system may still say you that, as the Owlyshield installer is not frequently downloaded, it may be dangerous so you should discard it. Well that's not true. On the contrary you should keep it using the appropriate option (Keep). Once this achieved please run the installer and follow the installation process.
+
+Click on Run in the security warning (it is just because the free edition is not signed).
+
+Select installation language and click OK.
+
+Please read the licence agreement and accept it if you do agree (there is no booby trap since it is the European Union licence for open source products). 
+
+
 
 
 ## Why still another product against ransomwares ?
@@ -63,10 +72,4 @@ Within the frame of the free version usage we will do our best to help you findi
 However we cannot guarantee that we will do it in an immediate nor quick way.
 
 Issues that subscribers to our commercial version or valued added reseelers may rise will of course be handled in priority.
-
-
-
-	
-We plan to make the following components available to the community in the next future:
-* The malwares to cybersecurity researchers through a new online platform we are working on, including the 100,000 ransomwares we used to train our model
 
