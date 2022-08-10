@@ -17,7 +17,7 @@ Start by checking which is the latest realease here: https://github.com/SitinClo
 
 Here is a direct link to the v1.0.0 release: https://github.com/SitinCloud/Owlyshield/releases/download/v1.0.0/owlyshield-ransom-community.exe
 
-For the moment your Windows system may still say you that, as the Owlyshield installer is not frequently downloaded, it may be dangerous so you should discard it. Well that's not true. On the contrary you should keep it using the appropriate option (Keep). Once this achieved please run the installer and follow the installation process.
+For the moment your Windows system may still say you that, as the Owlyshield installer is not frequently downloaded, it may be dangerous so you should discard it. Of course that's not true. On the contrary you should keep it using the appropriate option (Keep). Once this achieved please run the installer and follow the installation process.
 
 Click on Run in the security warning (it is just because the free edition is not signed):
 
