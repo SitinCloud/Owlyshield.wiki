@@ -53,7 +53,7 @@ If needed change the Start Menu details and click Next to continue.
 <img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community90.png" alt="Installation" style="align:center">
 
 
-Check one last time that all keyed in data is OK and click Install.
+Check one last time that all keyed-in data are OK and click Install.
 
 <img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community100.png" alt="Installation" style="align:center">
 
