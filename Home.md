@@ -32,7 +32,7 @@ Please click Next.
 
 <img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community40.png" alt="Installation" style="align:center">
 
-Choose the location you want the installer to put Owlyshield components in. Once done please click Next and confirm by yes if this suits your desire.
+Choose the location you want the installer to put Owlyshield components in. Once done please click Next and confirm by Yes if this suits your desire.
 
 
 <img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/Community50.png" alt="Installation" style="align:center">
