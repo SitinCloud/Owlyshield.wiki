@@ -108,6 +108,9 @@ What we see everyday:
 * Critical state organisations and large corporations be victims of unsubtle attacks (for example, Sopra-Steria and three public hospitals were severy hit by the Ryuk Ransomware in France this year)
 * IT services relying entirely on closed proprietary security products they don't know anything about (*"We lost our data with a ransomware last year. But now we bought *XYZ* and feel protected"*). This is not a sound defense strategy
 
+Behavioural analysis is of real interest to help classifying malwares as illustrated by these first two principal components of a PCA performed on our training data:
+<img src="https://github.com/SitinCloud/Owlyshield/blob/main/Misc/PCA.png" alt="PCA" style="align:center">
+
 
 ## Free vs commercial versions
 
