@@ -1,3 +1,5 @@
+Documentation is being moved to [docs.sitincloud.com](docs.sitincloud.com).
+
 # Welcome to the Wiki!
 
 We at SitinCloud strongly believe that cybersecurity products should always be open-source:
